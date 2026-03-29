@@ -5,7 +5,6 @@ System hub: https://github.com/christianmontgomery220-svg/tcf-anonymo-ecosystem
 
 # Pre-Response AI Governance
 ## HCP + HPC — Pre-Response Governance Architecture for Human-AI Systems
-### Arquitetura de Governança Pré-Resposta para Sistemas Humano-IA
 
 **Author:** Chris Montgomery  
 **ORCID:** 0009-0009-5364-249X  
@@ -50,79 +49,79 @@ The result is an AI architecture in which inference is **conditional rather than
 
 ## Architecture
 
-### High-Level Flow (ASCII)
+### High-Level Flow
 
 ```
 ┌───────────────────────────────┐
-│            USUÁRIO            │
+│              USER             │
 └───────────────┬───────────────┘
                 ↓
 ┌───────────────────────────────┐
-│     CAMADA DE ENTRADA         │
-│ ─ texto / voz / imagem        │
-│ ─ contexto inicial            │
-│ ─ metadados (idade, rotina)   │
+│         INPUT LAYER           │
+│ ─ text / voice / image        │
+│ ─ initial context             │
+│ ─ metadata (age, routine)     │
 └───────────────┬───────────────┘
                 ↓
 ┌───────────────────────────────┐
-│     HCP LAYER (CORE)          │
-│ Human-Centered Processing     │
+│       HCP LAYER (CORE)        │
+│  Human-Centered Processing    │
 │                               │
-│ ─ Gate -1 (transparência)     │
-│ ─ neutralidade de identidade  │
-│ ─ triagem inicial (6Q)        │
-│ ─ leitura de risco            │
-│ ─ definição de zona (rasa)    │
-│ ─ regulação de profundidade   │
+│ ─ Gate -1 (transparency)      │
+│ ─ identity neutrality         │
+│ ─ initial triage (6Q)         │
+│ ─ risk reading                │
+│ ─ zone definition (shallow)   │
+│ ─ depth regulation            │
 └───────────────┬───────────────┘
                 ↓
 ┌───────────────────────────────┐
-│    DECISION ENGINE            │
-│ Governança / Orquestração     │
+│       DECISION ENGINE         │
+│  Governance / Orchestration   │
 │                               │
-│ ─ autorização de resposta     │
-│ ─ bloqueio ou redução         │
-│ ─ fallback seguro             │
-│ ─ logging e auditoria         │
-│ ─ score de risco              │
+│ ─ response authorization      │
+│ ─ blocking or reduction       │
+│ ─ safe fallback               │
+│ ─ logging and audit           │
+│ ─ risk score                  │
 └───────────────┬───────────────┘
                 ↓
 ┌───────────────────────────────┐
-│       IA PRINCIPAL            │
+│          AI CORE              │
 │                               │
 │ ─ LLM                         │
-│ ─ classificação               │
+│ ─ classification              │
 │ ─ embeddings                  │
-│ ─ voz / multimodal            │
+│ ─ voice / multimodal          │
 │                               │
-│ (responde dentro dos limites) │
+│ (responds within limits)      │
 └───────────────┬───────────────┘
                 ↓
 ┌───────────────────────────────┐
-│     RESPOSTA AO USUÁRIO       │
-│ ─ controlada                  │
-│ ─ contextualizada             │
-│ ─ limitada por governança     │
+│       USER RESPONSE           │
+│ ─ controlled                  │
+│ ─ contextualized              │
+│ ─ governance-limited          │
 └───────────────┬───────────────┘
                 ↓
 ┌───────────────────────────────┐
-│  CAMADA LONGITUDINAL          │
+│     LONGITUDINAL LAYER        │
 │                               │
-│ ─ histórico seguro            │
-│ ─ padrões                     │
-│ ─ evolução temporal           │
+│ ─ secure history              │
+│ ─ patterns                    │
+│ ─ temporal evolution          │
 │ ─ dashboards                  │
 └───────────────┬───────────────┘
                 ↓
 ════════════════════════════════════
-        HPC (INFRAESTRUTURA)
+         HPC (INFRASTRUCTURE)
 ════════════════════════════════════
 │ ─ clusters / GPUs              │
-│ ─ processamento paralelo       │
-│ ─ filas distribuídas           │
-│ ─ armazenamento massivo        │
-│ ─ análise multiusuário         │
-│ ─ escalabilidade               │
+│ ─ parallel processing          │
+│ ─ distributed queues           │
+│ ─ massive storage              │
+│ ─ multi-user analysis          │
+│ ─ scalability                  │
 ════════════════════════════════════
 ```
 
@@ -133,7 +132,7 @@ flowchart TD
 
 A[User] --> B[Input Layer\nText / Voice / Context]
 
-B --> C[HCP Layer\nGate -1\nTriagem\nRisk Reading\nDepth Control]
+B --> C[HCP Layer\nGate -1\nTriage\nRisk Reading\nDepth Control]
 
 C --> D[Decision Engine\nGovernance\nAuthorization\nRisk Scoring]
 
@@ -280,7 +279,7 @@ if stable_context and safe_zone:
   "input_type": "text",
   "content": "user message",
   "metadata": {
-    "language": "pt-BR",
+    "language": "en",
     "channel": "mobile"
   }
 }
