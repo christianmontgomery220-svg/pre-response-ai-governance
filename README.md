@@ -14,7 +14,8 @@ System hub: https://github.com/christianmontgomery220-svg/tcf-anonymo-ecosystem
 **Intellectual Framework:** TCF/TFB  
 **Project Title:** Theory of Fundamental Belief  
 **Year:** 2026  
-**Copyright:** © 2025–2026 Chris Montgomery
+**Copyright:** © 2025–2026 Chris Montgomery  
+**Zenodo Record:** https://doi.org/10.5281/zenodo.19302645
 
 ---
 
